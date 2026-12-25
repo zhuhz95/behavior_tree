@@ -70,7 +70,7 @@ patrol_bt/
 ```bash
 mkdir -p ~/patrol_ws/src
 cd ~/patrol_ws/src
-git clone <你的 GitHub 仓库地址> patrol_bt
+git clone https://github.com/zhuhz95/behavior_tree.git patrol_bt
 cd ~/patrol_ws
 source /opt/ros/humble/setup.bash
 colcon build --symlink-install
@@ -331,22 +331,22 @@ Sequence
 - 本包在 ROS 2 Humble 上编译/运行验证；BehaviorTree.CPP v4 的 Groot2 树格式与 v3 不兼容，请保持 `BTCPP_format="3"`。
 - 每次调整 `patrol_tree.xml` 后，`patrol_bt_node` 需要重启才会重新加载树。
 
-## 十二、上传 GitHub
+## 十二、GitHub 仓库
 
-本目录已经是一个 git 仓库（含首次提交）。推送到你的 GitHub 仓库：
+仓库地址：<https://github.com/zhuhz95/behavior_tree>
+
+源码目录：`~/patrol_ws/src/patrol_bt`（本机已配置好 `origin` 和 SSH 推送）。
+
+后续修改后直接：
 
 ```bash
 cd ~/patrol_ws/src/patrol_bt
-git remote add origin https://github.com/<你的用户名>/patrol_bt.git
-git push -u origin main
+git add -A
+git commit -m "说明本次修改"
+git push
 ```
 
-如果本地还没有提交身份，先设置：
-
-```bash
-git config user.name "你的名字"
-git config user.email "你的邮箱"
-```
+换到其他机器时，使用你自己的 GitHub 认证方式配置 `origin` 即可。
 
 ## License
 
