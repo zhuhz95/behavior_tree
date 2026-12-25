@@ -1,0 +1,102 @@
+[INFO] [patrol_bt_node-12]: process started with pid [16424]
+[patrol_bt_node-12] [INFO] [1798206108.804476678] [patrol_bt]: patrol_bt 已启动: 3 个巡逻点, 低电量阈值 30.0%, 初始电量 100.0%, 耗电 0.50%/s(移动时), 充电 20.0%/s, 树加载周期 50 ms
+[patrol_bt_node-12] [INFO] [1798206109.304652078] [patrol_bt]: 等待 Nav2 action server [navigate_to_pose] 与 [navigate_through_poses] ...
+[patrol_bt_node-12] [INFO] [1798206111.309546488] [patrol_bt]: 行为树加载成功: /home/zhuhz/patrol_ws/install/patrol_bt/share/patrol_bt/behavior_trees/patrol_tree.xml (17 个节点), 开始巡航
+[patrol_bt_node-12] [INFO] [1798206111.309584714] [patrol_bt]:   巡逻点 1: (8.00, 5.00), yaw=-0.30 rad
+[patrol_bt_node-12] [INFO] [1798206111.309591868] [patrol_bt]:   巡逻点 2: (18.00, 2.50), yaw=2.38 rad
+[patrol_bt_node-12] [INFO] [1798206111.309595362] [patrol_bt]:   巡逻点 3: (8.00, 12.00), yaw=-1.57 rad
+[patrol_bt_node-12] [INFO] [1798206111.309598550] [patrol_bt]:   充电点: (7.00, 2.00), yaw=0.00 rad
+[patrol_bt_node-12] [INFO] [1798206116.354897719] [patrol_bt]: 当前状态: PATROL, 电量: 97.6%
+[patrol_bt_node-12] [INFO] [1798206121.355110918] [patrol_bt]: 当前状态: PATROL, 电量: 95.1%
+[patrol_bt_node-12] [INFO] [1798206126.355257130] [patrol_bt]: 当前状态: PATROL, 电量: 92.6%
+[patrol_bt_node-12] [INFO] [1798206131.355423439] [patrol_bt]: 当前状态: PATROL, 电量: 90.1%
+[patrol_bt_node-12] [INFO] [1798206136.355552879] [patrol_bt]: 当前状态: PATROL, 电量: 87.6%
+[patrol_bt_node-12] [INFO] [1798206141.356145833] [patrol_bt]: 当前状态: PATROL, 电量: 85.2%
+[patrol_bt_node-12] [INFO] [1798206142.855785071] [patrol_bt]: [巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 12.00) -> (8.00, 5.00)
+[patrol_bt_node-12] [INFO] [1798206146.405964064] [patrol_bt]: 当前状态: PATROL, 电量: 83.1%
+[patrol_bt_node-12] [INFO] [1798206151.406126592] [patrol_bt]: 当前状态: PATROL, 电量: 80.6%
+[patrol_bt_node-12] [INFO] [1798206156.409033308] [patrol_bt]: 当前状态: PATROL, 电量: 78.2%
+[patrol_bt_node-12] [INFO] [1798206161.456385950] [patrol_bt]: 当前状态: PATROL, 电量: 75.6%
+[patrol_bt_node-12] [INFO] [1798206166.456662250] [patrol_bt]: 当前状态: PATROL, 电量: 73.2%
+[patrol_bt_node-12] [INFO] [1798206171.456781280] [patrol_bt]: 当前状态: PATROL, 电量: 70.7%
+[patrol_bt_node-12] [INFO] [1798206176.456951414] [patrol_bt]: 当前状态: PATROL, 电量: 68.2%
+[patrol_bt_node-12] [INFO] [1798206181.457078266] [patrol_bt]: 当前状态: PATROL, 电量: 65.7%
+[patrol_bt_node-12] [INFO] [1798206186.457267240] [patrol_bt]: 当前状态: PATROL, 电量: 63.2%
+[patrol_bt_node-12] [INFO] [1798206191.457482265] [patrol_bt]: 当前状态: PATROL, 电量: 60.7%
+[patrol_bt_node-12] [INFO] [1798206196.457651532] [patrol_bt]: 当前状态: PATROL, 电量: 58.2%
+[patrol_bt_node-12] [INFO] [1798206199.707744714] [patrol_bt]: [巡逻窗口] 本轮巡逻完成，下一组目标: (18.00, 2.50) -> (8.00, 12.00)
+[patrol_bt_node-12] [INFO] [1798206201.457780942] [patrol_bt]: 当前状态: PATROL, 电量: 56.1%
+[patrol_bt_node-12] [INFO] [1798206206.457940382] [patrol_bt]: 当前状态: PATROL, 电量: 53.6%
+[patrol_bt_node-12] [INFO] [1798206211.458151748] [patrol_bt]: 当前状态: PATROL, 电量: 51.1%
+[patrol_bt_node-12] [INFO] [1798206216.458336726] [patrol_bt]: 当前状态: PATROL, 电量: 48.6%
+[patrol_bt_node-12] [INFO] [1798206221.458590406] [patrol_bt]: 当前状态: PATROL, 电量: 46.1%
+[patrol_bt_node-12] [INFO] [1798206226.458684550] [patrol_bt]: 当前状态: PATROL, 电量: 43.6%
+[patrol_bt_node-12] [INFO] [1798206231.458832126] [patrol_bt]: 当前状态: PATROL, 电量: 41.1%
+[patrol_bt_node-12] [INFO] [1798206236.459019796] [patrol_bt]: 当前状态: PATROL, 电量: 38.6%
+[patrol_bt_node-12] [INFO] [1798206241.459170129] [patrol_bt]: 当前状态: PATROL, 电量: 36.1%
+[patrol_bt_node-12] [INFO] [1798206246.459351354] [patrol_bt]: 当前状态: PATROL, 电量: 33.7%
+[patrol_bt_node-12] [INFO] [1798206251.459538503] [patrol_bt]: 当前状态: PATROL, 电量: 31.2%
+[patrol_bt_node-12] [WARN] [1798206254.109567605] [patrol_bt]: [低电量判断] 电量 30.0% < 30.0%，中断当前巡逻，转去充电点
+[patrol_bt_node-12] [INFO] [1798206254.139307709] [patrol_bt]: [状态写入] PATROL -> GO_CHARGE
+[patrol_bt_node-12] [INFO] [1798206256.459763086] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 28.8%
+[patrol_bt_node-12] [INFO] [1798206261.459905730] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 26.3%
+[patrol_bt_node-12] [INFO] [1798206266.460350223] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 23.8%
+[patrol_bt_node-12] [INFO] [1798206271.510275548] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 21.3%
+[patrol_bt_node-12] [INFO] [1798206276.510444133] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 18.8%
+[patrol_bt_node-12] [INFO] [1798206281.510674644] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 16.4%
+[patrol_bt_node-12] [INFO] [1798206284.060735819] [patrol_bt]: [状态写入] GO_CHARGE -> CHARGING
+[patrol_bt_node-12] [INFO] [1798206284.060800305] [patrol_bt]: [充电等待] 到达充电点，开始充电，当前电量 15.4%，充电速度 20.0%/s
+[patrol_bt_node-12] [INFO] [1798206284.910671361] [patrol_bt]: [低电量判断] 电量回到阈值以上: 31.4%
+[patrol_bt_node-12] [INFO] [1798206286.511475290] [patrol_bt]: 当前状态: CHARGING, 电量: 63.4%
+[patrol_bt_node-12] [INFO] [1798206288.360838204] [patrol_bt]: [充电等待] 充电完成，电量 100.0%，继续巡逻
+[patrol_bt_node-12] [INFO] [1798206288.360897046] [patrol_bt]: [状态写入] CHARGING -> PATROL
+[patrol_bt_node-12] [INFO] [1798206291.561028415] [patrol_bt]: 当前状态: PATROL, 电量: 98.5%
+[patrol_bt_node-12] [INFO] [1798206296.561377510] [patrol_bt]: 当前状态: PATROL, 电量: 96.0%
+[patrol_bt_node-12] [INFO] [1798206301.561875616] [patrol_bt]: 当前状态: PATROL, 电量: 93.6%
+[patrol_bt_node-12] [INFO] [1798206306.611535647] [patrol_bt]: 当前状态: PATROL, 电量: 91.3%
+[patrol_bt_node-12] [INFO] [1798206311.611709559] [patrol_bt]: 当前状态: PATROL, 电量: 88.8%
+[patrol_bt_node-12] [INFO] [1798206316.611885897] [patrol_bt]: 当前状态: PATROL, 电量: 86.3%
+[patrol_bt_node-12] [INFO] [1798206321.612080448] [patrol_bt]: 当前状态: PATROL, 电量: 83.8%
+[patrol_bt_node-12] [INFO] [1798206326.612205563] [patrol_bt]: 当前状态: PATROL, 电量: 81.3%
+[patrol_bt_node-12] [INFO] [1798206331.613634130] [patrol_bt]: 当前状态: PATROL, 电量: 78.8%
+[patrol_bt_node-12] [INFO] [1798206336.662611426] [patrol_bt]: 当前状态: PATROL, 电量: 76.3%
+[patrol_bt_node-12] [INFO] [1798206341.662770448] [patrol_bt]: 当前状态: PATROL, 电量: 73.8%
+[patrol_bt_node-12] [INFO] [1798206346.662927355] [patrol_bt]: 当前状态: PATROL, 电量: 71.4%
+[patrol_bt_node-12] [INFO] [1798206351.663114897] [patrol_bt]: 当前状态: PATROL, 电量: 68.9%
+[patrol_bt_node-12] [INFO] [1798206356.663338841] [patrol_bt]: 当前状态: PATROL, 电量: 66.4%
+[patrol_bt_node-12] [INFO] [1798206361.663490857] [patrol_bt]: 当前状态: PATROL, 电量: 64.0%
+[patrol_bt_node-12] [INFO] [1798206363.913589665] [patrol_bt]: [巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 5.00) -> (18.00, 2.50)
+[patrol_bt_node-12] [INFO] [1798206366.663732745] [patrol_bt]: 当前状态: PATROL, 电量: 61.8%
+[patrol_bt_node-12] [INFO] [1798206371.663847346] [patrol_bt]: 当前状态: PATROL, 电量: 59.3%
+[patrol_bt_node-12] [INFO] [1798206376.664546212] [patrol_bt]: 当前状态: PATROL, 电量: 56.8%
+[patrol_bt_node-12] [INFO] [1798206381.665307848] [patrol_bt]: 当前状态: PATROL, 电量: 54.3%
+[patrol_bt_node-12] [INFO] [1798206386.714654773] [patrol_bt]: 当前状态: PATROL, 电量: 51.8%
+[patrol_bt_node-12] [INFO] [1798206391.764620446] [patrol_bt]: 当前状态: PATROL, 电量: 49.3%
+[patrol_bt_node-12] [INFO] [1798206396.764901684] [patrol_bt]: 当前状态: PATROL, 电量: 46.8%
+[patrol_bt_node-12] [INFO] [1798206401.764951530] [patrol_bt]: 当前状态: PATROL, 电量: 44.3%
+[patrol_bt_node-12] [INFO] [1798206406.765093315] [patrol_bt]: 当前状态: PATROL, 电量: 41.8%
+[patrol_bt_node-12] [INFO] [1798206410.365320076] [patrol_bt]: [巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 12.00) -> (8.00, 5.00)
+[patrol_bt_node-12] [INFO] [1798206411.765381733] [patrol_bt]: 当前状态: PATROL, 电量: 39.9%
+[patrol_bt_node-12] [INFO] [1798206416.765486141] [patrol_bt]: 当前状态: PATROL, 电量: 37.8%
+[patrol_bt_node-12] [INFO] [1798206421.815435259] [patrol_bt]: 当前状态: PATROL, 电量: 35.2%
+[patrol_bt_node-12] [INFO] [1798206426.865339981] [patrol_bt]: 当前状态: PATROL, 电量: 32.7%
+[patrol_bt_node-12] [INFO] [1798206431.915188834] [patrol_bt]: 当前状态: PATROL, 电量: 30.2%
+[patrol_bt_node-12] [WARN] [1798206432.365076437] [patrol_bt]: [低电量判断] 电量 30.0% < 30.0%，中断当前巡逻，转去充电点
+[patrol_bt_node-12] [INFO] [1798206432.389643199] [patrol_bt]: [状态写入] PATROL -> GO_CHARGE
+[patrol_bt_node-12] [INFO] [1798206436.915191802] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 27.7%
+[patrol_bt_node-12] [INFO] [1798206441.964963941] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 25.2%
+[patrol_bt_node-12] [INFO] [1798206446.965053459] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 22.7%
+[patrol_bt_node-12] [INFO] [1798206451.966471737] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 20.2%
+[patrol_bt_node-12] [INFO] [1798206457.014637255] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 17.7%
+[patrol_bt_node-12] [INFO] [1798206462.064876823] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 15.2%
+[patrol_bt_node-12] [INFO] [1798206467.114510319] [patrol_bt]: 当前状态: GO_CHARGE, 电量: 12.7%
+[patrol_bt_node-12] [INFO] [1798206471.514357245] [patrol_bt]: [状态写入] GO_CHARGE -> CHARGING
+[patrol_bt_node-12] [INFO] [1798206471.514410885] [patrol_bt]: [充电等待] 到达充电点，开始充电，当前电量 11.6%，充电速度 20.0%/s
+[patrol_bt_node-12] [INFO] [1798206472.164306105] [patrol_bt]: 当前状态: CHARGING, 电量: 23.6%
+[patrol_bt_node-12] [INFO] [1798206472.564275740] [patrol_bt]: [低电量判断] 电量回到阈值以上: 31.6%
+[patrol_bt_node-12] [INFO] [1798206476.014228228] [patrol_bt]: [充电等待] 充电完成，电量 100.0%，继续巡逻
+[patrol_bt_node-12] [INFO] [1798206476.014283626] [patrol_bt]: [状态写入] CHARGING -> PATROL
+[patrol_bt_node-12] [INFO] [1798206477.214386314] [patrol_bt]: 当前状态: PATROL, 电量: 99.4%
+[patrol_bt_node-12] [INFO] [1798206482.214573616] [patrol_bt]: 当前状态: PATROL, 电量: 97.0%
+[patrol_bt_node-12] [INFO] [1798206487.264290039] [patrol_bt]: 当前状态: PATROL, 电量: 94.4%
+[patrol_bt_node-12] [INFO] [1798206492.264509917] [patrol_bt]: 当前状态: PATROL, 电量: 91.9%

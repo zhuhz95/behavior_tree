@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>patrol_bt</name>
+  <version>1.0.0</version>
+  <description>
+    Behavior-tree patrol assignment for ROS 2 Humble / Nav2:
+    three ordered patrol waypoints, simulated battery drain, low-battery
+    interruption of an in-flight patrol (reactive WhileDoElse), charging at a
+    charging station, and resuming patrol.  Uses the official Nav2
+    NavigateToPose / NavigateThroughPoses BT action nodes as plugins.
+  </description>
+  <maintainer email="zhuhz@users.noreply.github.com">zhuhz</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>ament_index_cpp</depend>
+  <depend>behaviortree_cpp_v3</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav2_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+  <depend>std_msgs</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>nav2_behavior_tree</exec_depend>
+  <exec_depend>nav2_bt_navigator</exec_depend>
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

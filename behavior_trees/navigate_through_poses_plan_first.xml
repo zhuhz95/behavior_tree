@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  navigate_through_poses_plan_first.xml
+
+  Inner behavior tree used by the Nav2 `navigate_through_poses` action server
+  (passed from patrol_tree.xml through the official NavigateThroughPoses BT
+  node's optional `behavior_tree` port).
+
+  It is a copy of Nav2 Humble's default
+      /opt/ros/humble/share/nav2_bt_navigator/behavior_trees/
+          navigate_through_poses_w_replanning_and_recovery.xml
+  with one change: before the regular "replan at 0.333 Hz + FollowPath"
+  pipeline, the goals are pruned and ONE path is computed synchronously
+  (Sequence: RemovePassedGoals -> ComputePathThroughPoses -> PipelineSequence).
+
+  Why: navigate_through_poses stores its last path on the server-side
+  blackboard.  Our mission repeats P1 -> P2 -> P3 forever; when the patrol
+  action finishes the robot is exactly at the old path's last pose (P3).  If a
+  new action is sent immediately, Nav2's RateController may not have produced a
+  new path yet and FollowPath sees the previous (already reached) path, so the
+  new goal "succeeds" instantly in a loop.  Planning once before FollowPath
+  makes every patrol cycle start from a fresh path.
+
+  NOTE: this file is loaded by nav2_bt_navigator, so its node types must all be
+  listed in the `bt_navigator.ros__parameters.plugin_lib_names` of
+  nav2_params.yaml (the default list already contains them).
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <Sequence name="PlanFirstThenFollow">
+        <!-- Initial plan, completed before FollowPath is allowed to start. -->
+        <RemovePassedGoals input_goals="{goals}" output_goals="{goals}" radius="1.2"/>
+        <ComputePathThroughPoses goals="{goals}" path="{path}" planner_id="GridBased"/>
+
+        <!-- Regular replanning while following the path. -->
+        <PipelineSequence name="NavigateWithReplanning">
+          <RateController hz="0.333">
+            <RecoveryNode number_of_retries="1" name="ComputePathThroughPoses">
+              <ReactiveSequence>
+                <RemovePassedGoals input_goals="{goals}" output_goals="{goals}" radius="1.2"/>
+                <ComputePathThroughPoses goals="{goals}" path="{path}" planner_id="GridBased"/>
+              </ReactiveSequence>
+              <ClearEntireCostmap name="ClearGlobalCostmap-Context"
+                                  service_name="global_costmap/clear_entirely_global_costmap"/>
+            </RecoveryNode>
+          </RateController>
+
+          <RecoveryNode number_of_retries="1" name="FollowPath">
+            <FollowPath path="{path}" controller_id="FollowPath"/>
+            <ClearEntireCostmap name="ClearLocalCostmap-Context"
+                                service_name="local_costmap/clear_entirely_local_costmap"/>
+          </RecoveryNode>
+        </PipelineSequence>
+      </Sequence>
+
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree"
+                                service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree"
+                                service_name="global_costmap/clear_entirely_global_costmap"/>
+          </Sequence>
+          <Spin spin_dist="1.57"/>
+          <Wait wait_duration="5"/>
+          <BackUp backup_dist="0.30" backup_speed="0.05"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

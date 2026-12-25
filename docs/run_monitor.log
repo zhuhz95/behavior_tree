@@ -1,0 +1,288 @@
+[   9.21s] AMCL pose (7.00, 4.00)
+[  33.68s] ACTION through goal=0a5d98b5 None -> EXECUTING
+[  33.68s] STATE None -> 'PATROL'
+[  33.68s] battery 100.0%
+[  33.93s] AMCL pose (7.08, 3.99)
+[  35.73s] battery 99.0%
+[  37.78s] battery 97.9%
+[  39.10s] AMCL pose (9.39, 4.42)
+[  39.79s] battery 97.0%
+[  41.84s] battery 96.0%
+[  43.89s] battery 95.0%
+[  44.43s] AMCL pose (11.68, 3.31)
+[  45.93s] battery 93.9%
+[  47.93s] battery 92.9%
+[  49.73s] AMCL pose (14.20, 3.15)
+[  49.94s] battery 91.9%
+[  51.98s] battery 90.9%
+[  53.98s] battery 89.9%
+[  55.21s] AMCL pose (16.77, 2.67)
+[  56.03s] battery 88.9%
+[  58.03s] battery 87.9%
+[  60.04s] battery 86.9%
+[  60.29s] AMCL pose (17.87, 2.40)
+[  62.08s] battery 85.9%
+[  64.08s] battery 85.0%
+[  64.64s] ACTION through goal=0a5d98b5 EXECUTING -> SUCCEEDED
+[  65.19s] ACTION through goal=59eb1fb6 None -> EXECUTING
+[  66.09s] battery 84.5%
+[  66.13s] AMCL pose (17.82, 2.66)
+[  68.14s] battery 83.4%
+[  70.19s] battery 82.4%
+[  71.49s] AMCL pose (16.81, 4.95)
+[  72.24s] battery 81.3%
+[  74.24s] battery 80.4%
+[  76.29s] battery 79.4%
+[  76.52s] AMCL pose (15.54, 6.99)
+[  78.29s] battery 78.4%
+[  80.34s] battery 77.4%
+[  81.75s] AMCL pose (14.07, 9.04)
+[  82.39s] battery 76.3%
+[  84.39s] battery 75.3%
+[  86.39s] battery 74.3%
+[  86.78s] AMCL pose (12.68, 10.98)
+[  88.44s] battery 73.3%
+[  90.49s] battery 72.3%
+[  91.97s] AMCL pose (10.43, 11.89)
+[  92.49s] battery 71.3%
+[  94.54s] battery 70.2%
+[  96.59s] battery 69.2%
+[  96.99s] AMCL pose (8.24, 11.45)
+[  98.59s] battery 68.3%
+[ 100.59s] battery 67.3%
+[ 102.11s] AMCL pose (9.48, 9.40)
+[ 102.64s] battery 66.3%
+[ 104.69s] battery 65.2%
+[ 106.69s] battery 64.2%
+[ 107.24s] AMCL pose (10.60, 7.23)
+[ 108.74s] battery 63.2%
+[ 110.74s] battery 62.2%
+[ 112.24s] AMCL pose (9.23, 5.56)
+[ 112.79s] battery 61.2%
+[ 114.79s] battery 60.2%
+[ 116.79s] battery 59.2%
+[ 117.33s] AMCL pose (8.09, 5.09)
+[ 118.84s] battery 58.1%
+[ 120.84s] battery 57.2%
+[ 121.46s] ACTION through goal=59eb1fb6 EXECUTING -> SUCCEEDED
+[ 122.04s] ACTION through goal=860d955e None -> EXECUTING
+[ 122.74s] AMCL pose (8.21, 4.92)
+[ 122.84s] battery 56.5%
+[ 124.89s] battery 55.5%
+[ 126.89s] battery 54.5%
+[ 128.08s] AMCL pose (10.46, 3.69)
+[ 128.89s] battery 53.5%
+[ 130.94s] battery 52.5%
+[ 132.99s] battery 51.5%
+[ 133.47s] AMCL pose (12.98, 3.24)
+[ 134.99s] battery 50.4%
+[ 137.04s] battery 49.5%
+[ 138.73s] AMCL pose (15.53, 3.03)
+[ 139.04s] battery 48.4%
+[ 141.09s] battery 47.5%
+[ 143.09s] battery 46.5%
+[ 143.83s] AMCL pose (17.69, 3.18)
+[ 145.09s] battery 45.4%
+[ 147.14s] battery 44.4%
+[ 149.14s] battery 43.4%
+[ 149.42s] AMCL pose (16.55, 5.54)
+[ 151.19s] battery 42.4%
+[ 153.19s] battery 41.4%
+[ 154.63s] AMCL pose (15.08, 7.59)
+[ 155.24s] battery 40.4%
+[ 157.24s] battery 39.4%
+[ 159.29s] battery 38.4%
+[ 159.83s] AMCL pose (13.64, 9.62)
+[ 161.29s] battery 37.3%
+[ 163.34s] battery 36.3%
+[ 165.04s] AMCL pose (12.09, 11.49)
+[ 165.34s] battery 35.4%
+[ 167.34s] battery 34.3%
+[ 169.39s] battery 33.3%
+[ 170.50s] AMCL pose (9.54, 12.02)
+[ 171.39s] battery 32.4%
+[ 173.44s] battery 31.3%
+[ 175.44s] battery 30.3%
+[ 175.63s] AMCL pose (8.09, 12.09)
+[ 176.44s] ACTION through goal=860d955e EXECUTING -> CANCELING
+[ 176.47s] STATE 'PATROL' -> 'GO_CHARGE'
+[ 176.47s] ACTION to_pose goal=2af7c9d0 None -> EXECUTING
+[ 176.47s] ACTION through goal=860d955e CANCELING -> CANCELED
+[ 177.49s] battery 29.4%
+[ 179.49s] battery 28.5%
+[ 180.70s] AMCL pose (7.08, 10.35)
+[ 181.54s] battery 27.5%
+[ 183.59s] battery 26.4%
+[ 185.59s] battery 25.4%
+[ 186.23s] AMCL pose (5.71, 8.06)
+[ 187.59s] battery 24.4%
+[ 189.64s] battery 23.4%
+[ 191.53s] AMCL pose (5.54, 5.65)
+[ 191.69s] battery 22.4%
+[ 193.74s] battery 21.3%
+[ 195.79s] battery 20.4%
+[ 196.76s] AMCL pose (6.53, 3.40)
+[ 197.79s] battery 19.3%
+[ 199.84s] battery 18.3%
+[ 201.84s] battery 17.4%
+[ 202.03s] AMCL pose (6.99, 2.15)
+[ 203.89s] battery 16.3%
+[ 205.83s] ACTION to_pose goal=2af7c9d0 EXECUTING -> SUCCEEDED
+[ 205.94s] battery 15.4%
+[ 206.39s] STATE 'GO_CHARGE' -> 'CHARGING'
+[ 207.94s] battery 45.4%
+[ 209.94s] battery 85.4%
+[ 210.69s] STATE 'CHARGING' -> 'PATROL'
+[ 210.69s] ACTION through goal=13a46aab None -> EXECUTING
+[ 211.39s] AMCL pose (7.12, 1.99)
+[ 211.94s] battery 99.4%
+[ 213.94s] battery 98.4%
+[ 215.94s] battery 97.4%
+[ 217.99s] battery 96.4%
+[ 219.99s] battery 95.5%
+[ 221.73s] AMCL pose (7.96, 2.02)
+[ 221.99s] battery 94.5%
+[ 224.04s] battery 93.5%
+[ 226.09s] battery 92.5%
+[ 227.83s] AMCL pose (8.22, 2.06)
+[ 228.09s] battery 91.6%
+[ 230.14s] battery 90.6%
+[ 232.19s] battery 89.6%
+[ 233.12s] AMCL pose (10.54, 2.41)
+[ 234.19s] battery 88.7%
+[ 236.19s] battery 87.7%
+[ 238.19s] battery 86.7%
+[ 238.30s] AMCL pose (12.98, 2.63)
+[ 240.24s] battery 85.7%
+[ 242.24s] battery 84.6%
+[ 243.72s] AMCL pose (15.51, 2.03)
+[ 244.29s] battery 83.6%
+[ 246.29s] battery 82.6%
+[ 248.35s] battery 81.6%
+[ 248.73s] AMCL pose (17.23, 2.85)
+[ 250.39s] battery 80.5%
+[ 252.44s] battery 79.5%
+[ 254.14s] AMCL pose (15.04, 3.98)
+[ 254.44s] battery 78.5%
+[ 256.44s] battery 77.5%
+[ 258.49s] battery 76.6%
+[ 259.20s] AMCL pose (14.17, 6.23)
+[ 260.54s] battery 75.5%
+[ 262.59s] battery 74.5%
+[ 264.38s] AMCL pose (13.35, 8.51)
+[ 264.60s] battery 73.5%
+[ 266.64s] battery 72.5%
+[ 268.64s] battery 71.5%
+[ 269.63s] AMCL pose (12.74, 10.71)
+[ 270.69s] battery 70.5%
+[ 272.74s] battery 69.5%
+[ 274.69s] AMCL pose (10.82, 11.90)
+[ 274.79s] battery 68.4%
+[ 276.79s] battery 67.5%
+[ 278.84s] battery 66.4%
+[ 280.80s] AMCL pose (8.28, 12.06)
+[ 280.84s] battery 65.5%
+[ 282.89s] battery 64.5%
+[ 284.89s] battery 63.6%
+[ 285.68s] ACTION through goal=13a46aab EXECUTING -> SUCCEEDED
+[ 286.24s] ACTION through goal=99c55fcd None -> EXECUTING
+[ 286.48s] AMCL pose (7.95, 12.01)
+[ 286.94s] battery 62.8%
+[ 288.94s] battery 61.8%
+[ 290.99s] battery 60.8%
+[ 291.91s] AMCL pose (9.22, 9.77)
+[ 292.99s] battery 59.8%
+[ 294.99s] battery 58.8%
+[ 296.99s] battery 57.8%
+[ 297.43s] AMCL pose (10.51, 7.51)
+[ 298.99s] battery 56.8%
+[ 301.04s] battery 55.8%
+[ 302.83s] AMCL pose (9.31, 5.60)
+[ 303.09s] battery 54.8%
+[ 305.14s] battery 53.8%
+[ 307.19s] battery 52.7%
+[ 307.94s] AMCL pose (10.08, 4.03)
+[ 309.19s] battery 51.7%
+[ 311.24s] battery 50.7%
+[ 313.17s] AMCL pose (12.33, 3.33)
+[ 313.24s] battery 49.7%
+[ 315.30s] battery 48.7%
+[ 317.34s] battery 47.7%
+[ 318.49s] AMCL pose (14.89, 3.14)
+[ 319.34s] battery 46.7%
+[ 321.39s] battery 45.6%
+[ 323.39s] battery 44.7%
+[ 324.10s] AMCL pose (17.43, 2.49)
+[ 325.44s] battery 43.7%
+[ 327.44s] battery 42.6%
+[ 329.31s] AMCL pose (17.97, 2.38)
+[ 329.44s] battery 41.7%
+[ 331.44s] battery 40.8%
+[ 332.12s] ACTION through goal=99c55fcd EXECUTING -> SUCCEEDED
+[ 332.70s] ACTION through goal=279bf7ce None -> EXECUTING
+[ 333.45s] battery 40.3%
+[ 334.58s] AMCL pose (17.59, 3.15)
+[ 335.50s] battery 39.3%
+[ 337.54s] battery 38.5%
+[ 339.54s] battery 37.5%
+[ 339.88s] AMCL pose (17.10, 4.58)
+[ 341.59s] battery 36.5%
+[ 343.65s] battery 35.4%
+[ 344.92s] AMCL pose (15.80, 6.63)
+[ 345.69s] battery 34.5%
+[ 347.74s] battery 33.5%
+[ 349.79s] battery 32.4%
+[ 350.16s] AMCL pose (14.31, 8.64)
+[ 351.79s] battery 31.4%
+[ 353.85s] battery 30.4%
+[ 354.70s] ACTION through goal=279bf7ce EXECUTING -> CANCELING
+[ 354.72s] ACTION through goal=279bf7ce CANCELING -> CANCELED
+[ 354.72s] ACTION to_pose goal=9f4ccf47 None -> EXECUTING
+[ 354.72s] STATE 'PATROL' -> 'GO_CHARGE'
+[ 355.25s] AMCL pose (13.03, 10.41)
+[ 355.89s] battery 29.4%
+[ 357.89s] battery 28.3%
+[ 359.90s] battery 27.4%
+[ 360.43s] AMCL pose (12.65, 8.61)
+[ 361.94s] battery 26.4%
+[ 363.94s] battery 25.4%
+[ 365.56s] AMCL pose (12.75, 6.47)
+[ 365.99s] battery 24.3%
+[ 367.99s] battery 23.4%
+[ 370.04s] battery 22.3%
+[ 370.89s] AMCL pose (12.69, 4.08)
+[ 372.10s] battery 21.3%
+[ 374.14s] battery 20.3%
+[ 376.19s] battery 19.2%
+[ 376.22s] AMCL pose (10.59, 2.75)
+[ 378.24s] battery 18.3%
+[ 380.24s] battery 17.2%
+[ 381.71s] AMCL pose (8.03, 2.12)
+[ 382.29s] battery 16.2%
+[ 384.29s] battery 15.3%
+[ 386.35s] battery 14.2%
+[ 386.76s] AMCL pose (6.98, 2.17)
+[ 388.39s] battery 13.2%
+[ 390.39s] battery 12.2%
+[ 392.44s] battery 11.7%
+[ 393.28s] ACTION to_pose goal=9f4ccf47 EXECUTING -> SUCCEEDED
+[ 393.84s] STATE 'GO_CHARGE' -> 'CHARGING'
+[ 394.44s] battery 23.6%
+[ 396.49s] battery 63.6%
+[ 398.34s] STATE 'CHARGING' -> 'PATROL'
+[ 398.35s] ACTION through goal=8d8dab24 None -> EXECUTING
+[ 398.46s] AMCL pose (6.86, 2.05)
+[ 398.54s] battery 99.9%
+[ 400.54s] battery 98.9%
+[ 402.59s] battery 97.9%
+[ 403.47s] AMCL pose (6.64, 3.83)
+[ 404.59s] battery 96.9%
+[ 406.60s] battery 95.9%
+[ 408.64s] battery 94.9%
+[ 408.76s] AMCL pose (5.59, 6.09)
+[ 410.69s] battery 93.8%
+[ 412.74s] battery 92.8%
+[ 413.84s] AMCL pose (5.91, 8.35)
+[ 414.79s] battery 91.8%
+[ 416.84s] battery 90.8%
+[ 418.16s] ACTION through goal=8d8dab24 EXECUTING -> CANCELING

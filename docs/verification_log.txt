@@ -1,0 +1,63 @@
+端到端实测记录（节选）
+=====================
+
+环境
+----
+Ubuntu 22.04 / ROS 2 Humble / Nav2 1.1.20 / BehaviorTree.CPP 3.8.7 / Gazebo Classic 11
+地图: maps/my_map.yaml（demo_arena 20 m × 14 m）
+机器人: my_robot_description 的差速小车，出生点 (7, 4)
+命令: ros2 launch patrol_bt patrol_sim.launch.py gui:=false rviz:=false
+默认参数: 初始电量 100%, 低电量阈值 30%, 移动耗电 0.5%/s, 充电 20%/s
+完整记录: docs/run_patrol_bt.log (行为树节点日志) 与 docs/run_monitor.log (状态/动作/位姿监测)
+
+1. 滚动巡逻窗口（连起来就是 P1 → P2 → P3 → P1 → ...）
+------------------------------------------------------
+[巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 12.00) -> (8.00, 5.00)     # [P3, P1]
+[巡逻窗口] 本轮巡逻完成，下一组目标: (18.00, 2.50) -> (8.00, 12.00)    # [P2, P3]
+[巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 5.00) -> (18.00, 2.50)     # [P1, P2]
+[巡逻窗口] 本轮巡逻完成，下一组目标: (8.00, 12.00) -> (8.00, 5.00)    # [P3, P1]
+...
+P1=(8,5), P2=(18,2.5), P3=(8,12); 充电点=(7,2)
+
+2. 低电量在巡逻途中生效（第二次触发，正在开往 P3 的路上）
+---------------------------------------------------------
+[run_monitor] [354.70s] ACTION through goal=279bf7ce EXECUTING -> CANCELING
+[run_monitor] [354.72s] ACTION through goal=279bf7ce CANCELING -> CANCELED
+[run_monitor] [354.72s] ACTION to_pose goal=9f4ccf47 None -> EXECUTING
+[run_monitor] [354.72s] STATE 'PATROL' -> 'GO_CHARGE'
+[run_monitor] [355.25s] AMCL pose (13.03, 10.41)      # P2(18,2.5) 与 P3(8,12) 之间
+[run_patrol_bt] [低电量判断] 电量 30.0% < 30.0%，中断当前巡逻，转去充电点
+[run_patrol_bt] [状态写入] PATROL -> GO_CHARGE
+
+关键点: 低电量判断不是在 NavigateThroughPoses 结束之后才执行;
+WhileDoElse 每个 tick 重新判断条件, 条件翻转时 halt 正在运行的巡逻分支,
+已经发出的 navigate_through_poses 目标被 Cancel (CANCELED), 随后立刻发出
+navigate_to_pose 去充电点。
+
+3. 到充电点、充到 100%、继续巡逻
+--------------------------------
+[run_monitor] [386.76s] AMCL pose (6.98, 2.17)                # 到达充电点 (7,2)
+[run_monitor] [393.28s] ACTION to_pose ... EXECUTING -> SUCCEEDED
+[run_monitor] [393.84s] STATE 'GO_CHARGE' -> 'CHARGING'
+[run_patrol_bt] [状态写入] GO_CHARGE -> CHARGING
+[run_patrol_bt] [充电等待] 到达充电点，开始充电，当前电量 11.6%，充电速度 20.0%/s
+[run_patrol_bt] [充电等待] 充电完成，电量 100.0%，继续巡逻
+[run_patrol_bt] [状态写入] CHARGING -> PATROL
+[run_monitor] [398.34s] STATE 'CHARGING' -> 'PATROL'
+[run_monitor] [398.35s] ACTION through goal=8d8dab24 None -> EXECUTING
+    -> 继续巡逻, 窗口仍为 [P3, P1] (被中断的那一轮没有轮换)
+    -> 跑完后轮换为 [P2, P3] ...
+
+4. 第一次低电量触发（176.44s）
+------------------------------
+机器人当时已到 P3 附近、正在完成导航目标 (8.09,12.09), 同样触发取消并去充电:
+[run_monitor] [176.44s] ACTION through goal=860d955e EXECUTING -> CANCELING
+[run_monitor] [176.47s] STATE 'PATROL' -> 'GO_CHARGE'
+[run_monitor] [176.47s] ACTION to_pose goal=2af7c9d0 None -> EXECUTING
+随后在充电点从 15.4% 充到 100% (3.8 s), 于 210.69s 恢复 PATROL。
+
+已知现象
+--------
+取消 NavigateThroughPoses 时, Nav2 内部 BT 偶尔打印
+"Failed to get result for follow_path in node halt!" (嵌套 action 的 halt 等待超时),
+以及偶发 "Failed to make progress"; 上述记录中取消和后续充电/恢复都正常完成。

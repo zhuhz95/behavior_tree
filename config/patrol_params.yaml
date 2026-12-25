@@ -1,0 +1,44 @@
+# patrol_bt 参数
+#
+# 巡逻点 / 充电点都在 maps/my_map.yaml 这张 20 m x 14 m 的地图上选取。
+# patrol_poses 是扁平数组: [x1, y1, yaw1, x2, y2, yaw2, x3, y3, yaw3, ...]
+# 顺序就是 NavigateThroughPoses 依次经过的顺序; 单位: m, rad, frame = map.
+#
+# Nav2 的 controller goal checker 只看路径终点:
+#   - 终点等于机器人当前位置 -> 新目标瞬间成功;
+#   - 一次 action 里首尾是同一个点 (闭环) -> 机器人开头经过终点时就提前成功.
+# 因此每次 NavigateThroughPoses 只走 3 个点中的 2 个, 由树里的
+# RotatePatrolWindow 轮换窗口:
+#   [P1,P2] -> [P3,P1] -> [P2,P3] -> [P1,P2] -> ...
+# 连起来机器人依次走过 P1 -> P2 -> P3 -> P1 -> P2 -> P3 -> ... 反复巡逻.
+#
+# 默认值可在进行途中触发低电量:
+#   初始 100%, 移动时每秒掉 0.5% -> 约 140 s 移动后到 30%
+#   实测一整圈约 90~100 s, 所以会先跑完一圈多, 再在去下一个点的途中低电量;
+#   中途取消当前 NavigateThroughPoses 去充电, 充满后恢复当前窗口,
+#   继续 P1 -> P2 -> P3 -> P1 -> ... 的顺序
+patrol_bt:
+  ros__parameters:
+    use_sim_time: true
+
+    # 留空则使用 share/patrol_bt/behavior_trees/patrol_tree.xml
+    bt_xml: ""
+    tick_period_ms: 50
+    frame_id: "map"
+    odom_topic: "odom"
+
+    # 电量 / 充电仿真
+    low_battery_threshold: 0.3
+    initial_battery: 1.0
+    drain_per_second: 0.005   # 仅机器人在移动时消耗 (由 /odom 判断)
+    charge_per_second: 0.2    # 停在充电点时每秒充多少
+
+    # 3 个巡逻点 (x, y, yaw), 按顺序反复经过
+    patrol_poses: [
+      8.0, 5.0, -0.3029,
+      18.0, 2.5, 2.3800,
+      8.0, 12.0, -1.5708
+    ]
+
+    # 充电点 (x, y, yaw)
+    charge_pose: [7.0, 2.0, 0.0]
